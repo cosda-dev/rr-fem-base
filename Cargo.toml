@@ -1,0 +1,19 @@
+[package]
+name = "rr-fem-base"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+description = "FEM Base — shared DNA/traits/structs for FEM lineage"
+
+authors = ["CSA", "CTO"]
+
+[lib]
+name = "rr_fem_base"
+path = "src/lib.rs"
+
+[features]
+default = []
+std = []
+
+[dependencies]

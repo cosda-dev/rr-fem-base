@@ -1,0 +1,29 @@
+---
+id: AIL://rr.fem.base.manifest.v1
+intent: DECLARE_ENGINE
+status: ACTIVE
+version: "0.1.0"
+locale: vi-85
+authority: CRD / ENGINE-BUILD
+seal_state: CANON
+---
+
+# rr-fem-base — FEM Base DNA/Traits
+
+```yaml
+engine:
+  slug: "rr-fem-base"
+  domain: fem
+  partner: rr
+  layer: rr.fem
+
+provides:
+  - fem_identity
+  - fem_context
+  - fem_input_output
+  - fem_engine_trait
+
+constraints:
+  - no_std
+  - deterministic
+```
